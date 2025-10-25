@@ -53,3 +53,49 @@ for (let i = 0; i < numerePatru.length; i++) {
   produs *= numerePatru[i];
 }
 console.log(`Produsul elementelor este: ${produs}`);
+
+// Afișează elementele unui array în ordine inversă:
+
+let culoriUnu = ["roșu", "verde", "albastru", "galben"];
+for (let i = culoriUnu.length - 1; i >= 0; i--) {
+  console.log(culori[i]);
+}
+
+// Verifică dacă un array este gol:
+
+let arrayGol = [];
+if (arrayGol.length === 0) {
+  console.log("Array-ul este gol");
+} else {
+  console.log("Array-ul nu este gol");
+}
+
+// Găsește indexul unui element în array:
+
+let animale = ["câine", "pisică", "iepure"];
+let index = animale.indexOf("pisică");
+console.log(`Indicele pisicii este: ${index}`);
+
+// Scoate un element din array după index:
+
+let number = [10, 20, 30, 40];
+number.splice(2, 1);
+console.log(number);
+
+// Copiază un array într-un alt array:
+
+let original = [1, 2, 3];
+let copia = [...original];
+console.log(copia);
+
+// Transformă un array de string-uri în array de numere:
+
+let stringuri = ["5", "10", "15"];
+let numberOne = stringuri.map((str) => parseInt(str));
+console.log(numberOne);
+
+// Filtrează elementele pare dintr-un array:
+
+let numberUnu = [1, 2, 3, 4, 5, 6];
+let pare = numberUnu.filter((num) => num % 2 === 0);
+console.log(pare);
